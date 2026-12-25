@@ -1,0 +1,767 @@
+/* =========================================
+   PAGE
+========================================= */
+
+.header {
+    text-align: center;
+    padding: 35px 20px 20px;
+    background: #f8f7f2;
+}
+
+.header h1 {
+    margin: 0;
+    color: #09271c;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.header h3 {
+    margin: 12px 0 0;
+    color: #747873;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.detailscontainer {
+    width: 100%;
+    max-width: 1240px;
+
+    margin: 25px auto 50px;
+
+    padding: 0 25px;
+
+    box-sizing: border-box;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) 365px;
+
+    gap: 24px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   LEFT GUEST INFORMATION
+========================================= */
+
+.userdiv {
+    background: #faf9f5;
+
+    border: 1px solid #e5e3dc;
+
+    border-radius: 7px;
+
+    padding: 30px 32px;
+
+    box-sizing: border-box;
+
+    min-height: 690px;
+}
+
+
+/* Header inside guest card */
+
+.userdiv>div:first-child {
+    width: 100% !important;
+
+    height: auto !important;
+
+    padding: 0 !important;
+
+    background: transparent !important;
+}
+
+.userdiv>div:first-child h3 {
+    margin: 0;
+
+    color: #09271c;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 27px;
+
+    font-weight: 600;
+
+    text-transform: none;
+
+    letter-spacing: 0;
+}
+
+.userdiv>div:first-child hr {
+    margin: 18px 0 30px !important;
+
+    border: none;
+
+    border-top: 1px solid #e5e3dc;
+}
+
+
+/* =========================================
+   FORM AREA
+========================================= */
+
+.detailc {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    column-gap: 24px;
+
+    row-gap: 25px;
+
+    background: transparent !important;
+
+    box-sizing: border-box;
+}
+
+
+/* Form groups */
+
+.fname,
+.lname,
+.email,
+.number,
+.request {
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* First + Last */
+
+.fname>div,
+.lname>div,
+.email>div {
+    width: 100% !important;
+
+    height: auto !important;
+
+    box-sizing: border-box;
+}
+
+
+/* Email */
+
+.email {
+    grid-column: 1 / 3;
+}
+
+
+/* Phone */
+
+.number {
+    grid-column: 1 / 3;
+}
+
+
+/* Special request */
+
+.request {
+    grid-column: 1 / 3;
+}
+
+
+/* =========================================
+   LABELS
+========================================= */
+
+.detailc label {
+    display: block;
+
+    margin-bottom: 9px !important;
+
+    color: #535953;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    text-transform: none;
+
+    background: transparent !important;
+
+    width: auto !important;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.detailc input[type="text"],
+.detailc input[type="email"] {
+    width: 100% !important;
+
+    height: 49px !important;
+
+    padding: 0 15px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #dcded9;
+
+    border-radius: 4px;
+
+    background: #ffffff;
+
+    color: #24362e;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.detailc input::placeholder,
+.detailc textarea::placeholder {
+    color: #929791;
+
+    opacity: 1;
+}
+
+.detailc input:focus,
+.detailc textarea:focus {
+    border-color: #294b3b;
+
+    box-shadow: 0 0 0 2px rgba(41, 75, 59, 0.08);
+}
+
+
+/* =========================================
+   PHONE INPUT
+========================================= */
+
+.num1 {
+    width: 100%;
+
+    height: 49px;
+
+    border: 1px solid #dcded9;
+
+    border-radius: 4px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+/* react-phone-number-input */
+
+.num1 .PhoneInput {
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.num1 .PhoneInputCountry {
+    height: 100%;
+
+    padding: 0 12px;
+
+    margin: 0;
+
+    border-right: 1px solid #e3e4df;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.num1 .PhoneInputInput {
+    width: 100%;
+
+    height: 100%;
+
+    padding: 0 15px;
+
+    border: none !important;
+
+    outline: none !important;
+
+    box-shadow: none !important;
+
+    font-size: 15px;
+
+    color: #24362e;
+
+    background: transparent;
+}
+
+
+/* =========================================
+   SPECIAL REQUEST
+========================================= */
+
+.request textarea {
+    width: 100% !important;
+
+    height: 120px !important;
+
+    padding: 14px 15px;
+
+    box-sizing: border-box;
+
+    resize: vertical;
+
+    border: 1px solid #dcded9;
+
+    border-radius: 4px;
+
+    background: #ffffff;
+
+    color: #24362e;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    outline: none;
+}
+
+
+/* =========================================
+   CONTINUE BUTTON
+========================================= */
+
+.confBtn {
+    grid-column: 1 / 2;
+
+    width: 250px;
+
+    height: 50px;
+
+    margin-top: 5px;
+
+    display: flex !important;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: #032417;
+
+    border-radius: 4px;
+
+    color: #e2c85c;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.8px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.confBtn svg {
+    font-size: 14px;
+}
+
+.confBtn:hover {
+    background: #062e1e;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   RIGHT BOOKING SUMMARY
+========================================= */
+
+.roomdetails {
+    width: 100%;
+}
+
+.bookD {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e4df;
+
+    border-radius: 7px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 3px 10px rgba(20, 40, 30, 0.06);
+
+    position: sticky;
+
+    top: 20px;
+}
+
+
+/* =========================================
+   BOOKING HEADER
+========================================= */
+
+.bookinghead {
+    margin-bottom: 24px;
+}
+
+.bookinghead h1 {
+    margin: 0;
+
+    color: #09271c;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 25px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   ROOM IMAGE
+========================================= */
+
+.Bimage {
+    width: 100%;
+
+    height: 238px;
+
+    overflow: hidden;
+
+    border-radius: 3px;
+
+    margin-bottom: 25px;
+
+    background: #e9ebe7;
+}
+
+.Bimage img {
+    width: 100% !important;
+
+    height: 100% !important;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.Bimage:hover img {
+    transform: scale(1.02);
+}
+
+
+/* =========================================
+   DATE / GUEST ROW
+========================================= */
+
+.date {
+    width: 100%;
+
+    min-height: 58px;
+
+    display: grid;
+
+    grid-template-columns: 30px 1fr auto;
+
+    column-gap: 10px;
+
+    align-items: start;
+
+    padding: 12px 0;
+
+    box-sizing: border-box;
+}
+
+.one {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: center;
+}
+
+.calendarIcon {
+    color: #5d645f;
+}
+
+.two {
+    color: #24362e;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+.two div {
+    margin: 1px 0 0 !important;
+
+    background: transparent !important;
+
+    color: #747a75;
+
+    font-size: 13px;
+}
+
+.three {
+    text-align: right;
+}
+
+.three a {
+    color: #5d645f !important;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    text-decoration: underline;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   PRICE SECTION
+========================================= */
+
+.detailrate {
+    margin-top: 18px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #e7e8e4;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    color: #5e645f;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+.detailone {
+    color: #666c67;
+}
+
+.detailtwo {
+    color: #26392f;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   TOTAL
+========================================= */
+
+.Total {
+    margin-top: 20px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #e7e8e4;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.totalone h2 {
+    margin: 0;
+
+    color: #09271c;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 25px;
+
+    font-weight: 600;
+}
+
+.totaltwo {
+    color: #09271c;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 23px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .detailscontainer {
+        grid-template-columns: 1fr;
+
+        max-width: 700px;
+    }
+
+    .roomdetails {
+        order: 2;
+    }
+
+    .bookD {
+        position: static;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 25px 15px 15px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .header h3 {
+        font-size: 14px;
+    }
+
+    .detailscontainer {
+        padding: 0 12px;
+
+        margin-top: 15px;
+    }
+
+    .userdiv {
+        padding: 24px 18px;
+
+        min-height: auto;
+    }
+
+    .userdiv>div:first-child h3 {
+        font-size: 24px;
+    }
+
+    .detailc {
+        grid-template-columns: 1fr;
+
+        row-gap: 20px;
+    }
+
+    .fname,
+    .lname,
+    .email,
+    .number,
+    .request {
+        grid-column: 1;
+    }
+
+    .confBtn {
+        grid-column: 1;
+
+        width: 100%;
+    }
+
+    .bookD {
+        padding: 20px;
+    }
+
+    .bookinghead h1 {
+        font-size: 23px;
+    }
+
+    .Bimage {
+        height: 210px;
+    }
+
+    .detailrate {
+        font-size: 13px;
+    }
+
+    .totalone h2 {
+        font-size: 23px;
+    }
+
+    .totaltwo {
+        font-size: 21px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .userdiv {
+        padding: 20px 14px;
+    }
+
+    .bookD {
+        padding: 17px;
+    }
+
+    .Bimage {
+        height: 190px;
+    }
+
+    .date {
+        grid-template-columns: 27px 1fr auto;
+    }
+}
+
+.required {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+
+}

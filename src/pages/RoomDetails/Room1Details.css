@@ -1,0 +1,1578 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   IMAGE GALLERY
+   ========================================================= */
+
+.mains {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 40px;
+    padding: 0 30px;
+}
+
+.imgContainer {
+    width: 100%;
+    max-width: 1200px;
+    height: 600px;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    gap: 6px;
+
+    overflow: hidden;
+    border-radius: 18px;
+
+    background-color: transparent;
+}
+
+
+/* =========================================================
+   COMMON IMAGE
+   ========================================================= */
+
+.Rimg1 {
+    position: relative;
+
+    margin: 0;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    cursor: pointer;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* =========================================================
+   LARGE IMAGE
+   ========================================================= */
+
+.large {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    background-image: url("../../assets/room1/Room1(1).jpg");
+
+    border-radius: 18px 0 0 18px;
+}
+
+
+/* =========================================================
+   IMAGE 2
+   ========================================================= */
+
+.img2 {
+    grid-column: 2;
+    grid-row: 1;
+
+    background-image: url("../../assets/room1/Room1(2).jpg");
+}
+
+
+/* =========================================================
+   IMAGE 3
+   ========================================================= */
+
+.img3 {
+    grid-column: 3;
+    grid-row: 1;
+
+    background-image: url("../../assets/room1/Room1(3).jpg");
+
+    border-radius: 0 18px 0 0;
+}
+
+
+/* =========================================================
+   IMAGE 4
+   ========================================================= */
+
+.img4 {
+    grid-column: 2;
+    grid-row: 2;
+
+    background-image: url("../../assets/room1/Room1(4).jpg");
+}
+
+
+/* =========================================================
+   IMAGE 5
+   ========================================================= */
+
+.img5 {
+    grid-column: 3;
+    grid-row: 2;
+
+    background-image: url("../../assets/room1/Room1(5).jpg");
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 0 0 18px 0;
+}
+
+
+/* =========================================================
+   IMAGE 5 DARK OVERLAY
+   ========================================================= */
+
+.img5::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.30);
+
+    z-index: 1;
+}
+
+
+/* =========================================================
+   4+ TEXT
+   ========================================================= */
+
+.img5 h1 {
+    position: relative;
+    z-index: 2;
+
+    margin: 0;
+
+    color: white;
+
+    font-size: 42px;
+    font-weight: 500;
+
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =========================================================
+   IMAGE HOVER
+   ========================================================= */
+
+.Rimg1:hover {
+    transform: scale(1.02);
+
+    box-shadow:
+        rgba(50, 50, 93, 0.25) 0px 20px 40px -12px inset,
+        rgba(0, 0, 0, 0.30) 0px 12px 25px -15px inset;
+}
+
+
+/* =========================================================
+   ROOM DETAILS CONTAINER
+   ========================================================= */
+
+.Roomdetailscontainer {
+    width: 100%;
+
+    min-height: fit-content;
+
+    background: #ffffff;
+
+    margin-top: 40px;
+
+    padding: 45px 7%;
+}
+
+
+/* =========================================================
+   ROOM DETAILS MAIN GRID
+   ========================================================= */
+
+.roomD {
+    width: 100%;
+    max-width: 1240px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) 395px;
+
+    grid-template-rows: auto auto;
+
+    column-gap: 50px;
+
+    background: transparent;
+}
+
+
+/* =========================================================
+   ROOM NAME
+   ========================================================= */
+
+.roomname {
+    width: 100%;
+
+    background: transparent;
+
+    padding-top: 5px;
+}
+
+.cottageName {
+    background: transparent;
+}
+
+.cottageName h1 {
+    margin: 0;
+
+    color: #092b1b;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 62px;
+    font-weight: 400;
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+}
+
+
+/* =========================================================
+   RATING + LOCATION
+   ========================================================= */
+
+.Rating {
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+
+    margin-top: 24px;
+
+    background: transparent;
+}
+
+.rating {
+    color: #092b1b;
+
+    font-size: 15px;
+
+    flex-grow: 0;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #59605a;
+
+    font-size: 15px;
+
+    flex-grow: 0;
+}
+
+
+/* =========================================================
+   BOOKING AREA
+   ========================================================= */
+
+.roomBooking {
+    grid-column: 2;
+    grid-row: 1 / 3;
+
+    width: 100%;
+
+    display: block;
+
+    background: transparent;
+}
+
+
+/* =========================================================
+   BOOKING CARD
+   ========================================================= */
+
+.bookingContainer {
+    width: 100%;
+
+    padding: 26px;
+
+    background: #f7f5ee;
+
+    border: 1px solid #e3e0d7;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.08),
+        0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =========================================================
+   BOOKING HEADER
+   ========================================================= */
+
+.bookingHeader {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 21px;
+
+    border-bottom: 1px solid #e2dfd6;
+}
+
+
+/* =========================================================
+   PRICE
+   ========================================================= */
+
+.priceBox {
+    display: flex;
+    align-items: center;
+
+    color: #18281f;
+
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.priceBox svg {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   STAR
+   ========================================================= */
+
+.starBox {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #092b1b;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.starBox svg {
+    color: #092b1b !important;
+
+    width: 14px;
+    height: 14px;
+}
+
+
+/* =========================================================
+   CHECK-IN / CHECK-OUT / GUESTS
+   ========================================================= */
+
+.check {
+    width: 100%;
+
+    margin-top: 18px;
+
+    border: 1px solid #d3d0c7;
+
+    border-radius: 9px;
+
+    background: #faf9f4;
+
+    overflow: visible;
+}
+
+
+/* =========================================================
+   CHECK-IN
+   ========================================================= */
+
+.checkIn {
+    width: 50%;
+
+    float: left;
+
+    padding: 15px 13px;
+
+    border-right: 1px solid #d3d0c7;
+
+    background: transparent;
+}
+
+
+/* =========================================================
+   CHECK-OUT
+   ========================================================= */
+
+.checkout {
+    width: 50%;
+
+    float: left;
+
+    padding: 15px 13px;
+
+    background: transparent;
+}
+
+
+/* =========================================================
+   CLEAR FLOAT
+   ========================================================= */
+
+.check::after {
+    content: "";
+
+    display: block;
+
+    clear: both;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+.CI,
+.guestsLabel {
+    color: #4d554f;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.8px;
+
+    margin-bottom: 7px;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.CIdate {
+    width: 100%;
+}
+
+.CIdate input {
+    width: 100%;
+
+    padding: 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #17281f;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   GUESTS
+   ========================================================= */
+
+.guestsBox {
+    clear: both;
+
+    width: 100%;
+
+    padding: 15px 13px;
+
+    border-top: 1px solid #d3d0c7;
+
+    background: transparent;
+
+    position: relative;
+}
+
+.guestsBottom {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    color: #17281f;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.arrow {
+    display: flex;
+    align-items: center;
+
+    color: #5c625d;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   GUEST DROPDOWN
+   ========================================================= */
+
+.guestList {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    top: calc(100% - 1px);
+
+    background: #ffffff;
+
+    border: 1px solid #d3d0c7;
+
+    border-radius: 0 0 9px 9px;
+
+    overflow: hidden;
+
+    z-index: 1000;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.guestOption {
+    padding: 12px 14px;
+
+    color: #17281f;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.guestOption:hover {
+    background: #f3f1e9;
+}
+
+
+/* =========================================================
+   BOOKING BUTTON
+   ========================================================= */
+
+.bookingBTN {
+    width: 100%;
+
+    height: 52px;
+
+    margin-top: 17px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 8px;
+
+    background: #052b1a;
+
+    color: #f3d66c;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.1px;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.bookingBTN:hover {
+    background: #093c26;
+}
+
+
+/* =========================================================
+   PAYMENT DETAILS
+   ========================================================= */
+
+.amountDetail {
+    margin-top: 18px;
+}
+
+.information {
+    text-align: center;
+
+    color: #666963;
+
+    font-size: 13px;
+
+    margin-bottom: 22px;
+}
+
+.totalstay {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    color: #292d29;
+
+    font-size: 14px;
+
+    margin-bottom: 12px;
+}
+
+.stayDay {
+    display: flex;
+    align-items: center;
+
+    gap: 3px;
+}
+
+.stayAmount {
+    display: flex;
+    align-items: center;
+
+    gap: 2px;
+}
+
+
+/* =========================================================
+   TOTAL
+   ========================================================= */
+
+.total {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 18px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #dedbd2;
+}
+
+.totalText {
+    color: #092b1b;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 25px;
+
+    font-weight: 500;
+}
+
+.totalAmount {
+    display: flex;
+    align-items: center;
+
+    color: #092b1b;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 26px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   ABOUT SECTION
+   ========================================================= */
+
+.roomabout {
+    width: 100%;
+
+    margin-top: 45px;
+
+    padding-top: 38px;
+
+    border-top: 1px solid #e5e3dc;
+
+    background: transparent;
+}
+
+
+/* =========================================================
+   FULL SCREEN IMAGE / LIGHTBOX
+   ========================================================= */
+
+.fullimgcontainer {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    background-color: rgba(20, 20, 20, 0.65);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    background-image:
+        url("../../assets/room1/mountain(3).jpg");
+
+    z-index: 9999;
+}
+
+
+/* =========================================================
+   FULL IMAGE BOX
+   ========================================================= */
+
+.fullimgbox {
+    width: 65%;
+    height: 82%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.fullimgbox img {
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow:
+        rgba(0, 0, 0, 0.64) 0px 30px 80px 20px;
+}
+
+
+/* =========================================================
+   NEXT / PREVIOUS BUTTONS
+   ========================================================= */
+
+.nextbtn1,
+.nextbtn2 {
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    color: rgb(168, 165, 158);
+
+    transition: all 0.3s ease;
+
+    z-index: 10;
+}
+
+.nextbtn1:hover,
+.nextbtn2:hover {
+    color: rgb(111, 106, 97);
+
+    transform: scale(1.15);
+}
+
+
+/* =========================================================
+   IMAGE COUNTER
+   ========================================================= */
+
+.indexnum {
+    width: auto;
+
+    position: absolute;
+
+    bottom: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: white;
+
+    font-size: 24px;
+
+    z-index: 10;
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
+
+.closebtn {
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    color: rgb(205, 213, 217);
+
+    border-radius: 50%;
+
+    transition: all 0.3s ease;
+
+    z-index: 20;
+}
+
+.closebtn:hover {
+    color: rgb(101, 92, 92);
+
+    transform: scale(1.2);
+}
+
+
+/* =========================================================
+   IMAGE NAME
+   ========================================================= */
+
+.name {
+    position: absolute;
+
+    top: 15px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: rgb(220, 220, 220);
+
+    font-size: 18px;
+
+    z-index: 10;
+}
+
+
+/* =========================================================
+   TABLET
+   769px - 1024px
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    /* -------------------------
+       GALLERY
+       ------------------------- */
+
+    .mains {
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+
+    .imgContainer {
+        width: 100%;
+        max-width: 900px;
+
+        height: 500px;
+
+        grid-template-columns:
+            1.5fr 1fr 1fr;
+
+        grid-template-rows:
+            1fr 1fr;
+
+        gap: 5px;
+    }
+
+    .Rimg1 {
+        margin: 0;
+    }
+
+    .large {
+        grid-column: 1;
+        grid-row: 1 / 3;
+
+        border-radius: 14px 0 0 14px;
+    }
+
+    .img2 {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .img3 {
+        grid-column: 3;
+        grid-row: 1;
+
+        border-radius: 0 14px 0 0;
+    }
+
+    .img4 {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .img5 {
+        grid-column: 3;
+        grid-row: 2;
+
+        border-radius: 0 0 14px 0;
+    }
+
+    .Rimg1:hover {
+        transform: scale(1.01);
+    }
+
+
+    /* -------------------------
+       ROOM DETAILS
+       ------------------------- */
+
+    .Roomdetailscontainer {
+        padding: 35px 30px;
+    }
+
+    .roomD {
+        grid-template-columns:
+            minmax(0, 1fr) 330px;
+
+        column-gap: 30px;
+    }
+
+    .cottageName h1 {
+        font-size: 48px;
+    }
+
+    .bookingContainer {
+        padding: 22px;
+    }
+
+    .fullimgbox {
+        width: 75%;
+        height: 75%;
+    }
+
+    .closebtn {
+        right: 25px;
+        left: auto;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   481px - 768px
+   ========================================================= */
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    /* -------------------------
+       GALLERY
+       ------------------------- */
+
+    .mains {
+        margin-top: 25px;
+
+        padding: 0 15px;
+    }
+
+    .imgContainer {
+        width: 100%;
+
+        height: 420px;
+
+        grid-template-columns:
+            1.5fr 1fr;
+
+        grid-template-rows:
+            repeat(3, 1fr);
+
+        gap: 4px;
+
+        border-radius: 14px;
+    }
+
+    .Rimg1 {
+        margin: 0;
+
+        transform: none !important;
+    }
+
+    .large {
+        grid-column: 1;
+        grid-row: 1 / 4;
+
+        border-radius: 14px 0 0 14px;
+    }
+
+    .img2 {
+        grid-column: 2;
+        grid-row: 1;
+
+        border-radius: 0 14px 0 0;
+    }
+
+    .img3 {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .img4 {
+        display: none;
+    }
+
+    .img5 {
+        grid-column: 2;
+        grid-row: 3;
+
+        border-radius: 0 0 14px 0;
+    }
+
+    .img5 h1 {
+        font-size: 30px;
+    }
+
+
+    /* -------------------------
+       ROOM DETAILS
+       ------------------------- */
+
+    .Roomdetailscontainer {
+        margin-top: 25px;
+
+        padding: 30px 20px;
+    }
+
+    .roomD {
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+    .cottageName h1 {
+        font-size: 42px;
+
+        letter-spacing: -1px;
+    }
+
+    .Rating {
+        gap: 14px;
+
+        margin-top: 16px;
+
+        flex-wrap: wrap;
+    }
+
+    .roomBooking {
+        width: 100%;
+    }
+
+    .bookingContainer {
+        width: 100%;
+
+        padding: 22px;
+    }
+
+    .fullimgbox {
+        width: 90%;
+        height: 70%;
+    }
+
+    .closebtn {
+        top: 15px;
+        right: 20px;
+
+        left: auto;
+    }
+
+    .nextbtn1,
+    .nextbtn2 {
+        width: 55px;
+        height: 55px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   0px - 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    /* -------------------------
+       GALLERY
+       ------------------------- */
+
+    .mains {
+        margin-top: 20px;
+
+        padding: 0 10px;
+    }
+
+    .imgContainer {
+        width: 100%;
+
+        height: 300px;
+
+        grid-template-columns:
+            1.4fr 1fr;
+
+        grid-template-rows:
+            repeat(3, 1fr);
+
+        gap: 3px;
+
+        border-radius: 10px;
+    }
+
+    .Rimg1 {
+        margin: 0;
+
+        transform: none !important;
+    }
+
+    .large {
+        grid-column: 1;
+        grid-row: 1 / 4;
+
+        border-radius: 10px 0 0 10px;
+    }
+
+    .img2 {
+        grid-column: 2;
+        grid-row: 1;
+
+        border-radius: 0 10px 0 0;
+    }
+
+    .img3 {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .img4 {
+        display: none;
+    }
+
+    .img5 {
+        grid-column: 2;
+        grid-row: 3;
+
+        border-radius: 0 0 10px 0;
+    }
+
+    .img5 h1 {
+        font-size: 23px;
+    }
+
+
+    /* -------------------------
+       ROOM DETAILS
+       ------------------------- */
+
+    .Roomdetailscontainer {
+        margin-top: 20px;
+
+        padding: 25px 12px;
+    }
+
+    .roomD {
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 22px;
+    }
+
+
+    /* -------------------------
+       ROOM NAME
+       ------------------------- */
+
+    .cottageName h1 {
+        font-size: 32px;
+
+        line-height: 1.1;
+
+        letter-spacing: -1px;
+    }
+
+
+    /* -------------------------
+       RATING
+       ------------------------- */
+
+    .Rating {
+        gap: 10px;
+
+        margin-top: 14px;
+
+        flex-wrap: wrap;
+    }
+
+    .rating,
+    .location {
+        font-size: 13px;
+    }
+
+
+    /* -------------------------
+       BOOKING CARD
+       ------------------------- */
+
+    .bookingContainer {
+        width: 100%;
+
+        padding: 16px;
+
+        border-radius: 14px;
+    }
+
+
+    /* -------------------------
+       BOOKING HEADER
+       ------------------------- */
+
+    .bookingHeader {
+        padding-bottom: 16px;
+    }
+
+    .priceBox,
+    .starBox {
+        font-size: 13px;
+    }
+
+
+    /* -------------------------
+       CHECK-IN / CHECK-OUT
+       ------------------------- */
+
+    .check {
+        margin-top: 15px;
+    }
+
+    .checkIn,
+    .checkout {
+        padding: 12px 8px;
+    }
+
+    .CI,
+    .guestsLabel {
+        font-size: 10px;
+
+        letter-spacing: 0.5px;
+    }
+
+    .CIdate input {
+        font-size: 13px;
+    }
+
+
+    /* -------------------------
+       GUEST
+       ------------------------- */
+
+    .guestsBox {
+        padding: 12px 8px;
+    }
+
+    .guestsBottom {
+        font-size: 14px;
+    }
+
+    .guestOption {
+        padding: 11px 12px;
+
+        font-size: 13px;
+    }
+
+
+    /* -------------------------
+       BOOK BUTTON
+       ------------------------- */
+
+    .bookingBTN {
+        height: 48px;
+
+        margin-top: 15px;
+
+        font-size: 11px;
+
+        letter-spacing: 0.8px;
+    }
+
+
+    /* -------------------------
+       PAYMENT
+       ------------------------- */
+
+    .amountDetail {
+        margin-top: 16px;
+    }
+
+    .information {
+        font-size: 11px;
+
+        margin-bottom: 18px;
+    }
+
+    .totalstay {
+        font-size: 13px;
+
+        margin-bottom: 10px;
+    }
+
+    .total {
+        margin-top: 15px;
+
+        padding-top: 16px;
+    }
+
+    .totalText {
+        font-size: 20px;
+    }
+
+    .totalAmount {
+        font-size: 21px;
+    }
+
+
+    /* -------------------------
+       ABOUT
+       ------------------------- */
+
+    .roomabout {
+        margin-top: 25px;
+
+        padding-top: 25px;
+    }
+
+
+    /* -------------------------
+       LIGHTBOX
+       ------------------------- */
+
+    .fullimgcontainer {
+        width: 100vw;
+        height: 100vh;
+
+        padding: 10px;
+    }
+
+    .fullimgbox {
+        width: 94%;
+        height: 62%;
+    }
+
+    .fullimgbox img {
+        width: auto;
+        height: auto;
+
+        max-width: 100%;
+        max-height: 100%;
+
+        object-fit: contain;
+    }
+
+
+    /* -------------------------
+       CLOSE
+       ------------------------- */
+
+    .closebtn {
+        top: 12px;
+        right: 12px;
+
+        left: auto;
+
+        font-size: 17px;
+    }
+
+
+    /* -------------------------
+       NEXT / PREVIOUS
+       ------------------------- */
+
+    .nextbtn1,
+    .nextbtn2 {
+        width: 42px;
+        height: 42px;
+
+        position: absolute;
+    }
+
+    .nextbtn1 {
+        left: 4px;
+    }
+
+    .nextbtn2 {
+        right: 4px;
+    }
+
+
+    /* -------------------------
+       COUNTER
+       ------------------------- */
+
+    .indexnum {
+        bottom: 15px;
+
+        left: 50%;
+        right: auto;
+
+        transform: translateX(-50%);
+
+        font-size: 16px;
+    }
+
+
+    /* -------------------------
+       IMAGE NAME
+       ------------------------- */
+
+    .name {
+        top: 12px;
+
+        left: 50%;
+        right: auto;
+
+        transform: translateX(-50%);
+
+        font-size: 14px;
+
+        white-space: nowrap;
+    }
+}
+
+.room-description {
+    margin-top: 18px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+    color: #555;
+    font-size: 15px;
+    max-width: 850px;
+}
+
+.room-amenities {
+    margin-top: 25px;
+    margin-bottom: 35px;
+}
+
+.room-amenities h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.amenities-display {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 750px;
+}
+
+.amenity-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    background: #fff;
+    color: #333;
+    font-size: 15px;
+}
+
+.amenity-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #e8f5e9;
+    color: #238636;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .amenities-display {
+        grid-template-columns: 1fr;
+    }
+
+    .room-amenities h2 {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,295 @@
+/* =========================================================
+   FONT
+   This file is Montenegrin Gothic, so it is named correctly.
+   ========================================================= */
+
+@font-face {
+  font-family: "MontenegrinGothic";
+  src: url("../../assets/fonts/MontenegrinGothicOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* =========================================================
+   BASE (mobile first: 0 - 575px)
+   ========================================================= */
+
+.navbarClass {
+  min-height: 64px;
+  padding: 8px 0;
+  background-color: #f7f7f3;
+  border-bottom: 1px solid rgba(6, 27, 14, 0.12);
+}
+
+.navContainer {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Brand */
+
+.navbarClass .mist {
+  margin: 0;
+  padding: 0;
+  color: #061b0e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.navbarClass .mist:hover,
+.navbarClass .mist:focus {
+  color: #061b0e;
+}
+
+/* Hamburger button */
+
+.menuToggle {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid rgba(6, 27, 14, 0.25);
+  border-radius: 2px;
+}
+
+.menuToggle:focus {
+  box-shadow: 0 0 0 2px #735c00;
+}
+
+
+/* =========================================================
+   SIDEBAR
+   Do not put ".navbarClass" before these selectors: the open
+   sidebar is rendered outside the navbar.
+   ========================================================= */
+
+.sidebar.offcanvas {
+  --bs-offcanvas-width: min(82vw, 320px);
+  --bs-offcanvas-bg: #f7f7f3;
+  --bs-offcanvas-border-width: 0;
+}
+
+.sidebarHeader {
+  padding: 18px 20px;
+}
+
+.sidebarTitle {
+  color: #061b0e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+}
+
+.sidebarBody {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 20px 24px;
+}
+
+.sidebarNav {
+  flex-direction: column;
+}
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+.sidebarNav .nav-link.custom-link {
+  padding: 15px 4px;
+  color: #061b0e;
+  font-family: "MontenegrinGothic", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+  border: 0;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.sidebarNav .nav-link.custom-link:hover,
+.sidebarNav .nav-link.custom-link:focus-visible {
+  color: #735c00;
+}
+
+/* Current page */
+
+.sidebarNav .nav-link.custom-link.active {
+  color: #735c00;
+}
+
+
+/* =========================================================
+   BOOK BUTTON
+   Pinned to the bottom of the sidebar
+   ========================================================= */
+
+.btn.buttonBook {
+  --bs-btn-color: #d5b45b;
+  --bs-btn-bg: #061b0e;
+  --bs-btn-border-color: #061b0e;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #735c00;
+  --bs-btn-hover-border-color: #735c00;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: #735c00;
+  --bs-btn-active-border-color: #735c00;
+
+  flex-shrink: 0;
+  width: 100%;
+  margin-top: auto;
+  padding: 12px 18px;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.btn.buttonBook:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES (below 360px)
+   ========================================================= */
+
+@media (max-width: 359.98px) {
+  .navContainer {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .navbarClass .mist {
+    font-size: 18px;
+  }
+}
+
+
+/* =========================================================
+   LARGE PHONE (576px and up)
+   ========================================================= */
+
+@media (min-width: 576px) {
+  .navbarClass .mist {
+    font-size: 22px;
+  }
+}
+
+
+/* =========================================================
+   TABLET (768px - 991px)
+   ========================================================= */
+
+@media (min-width: 768px) {
+  .navbarClass {
+    min-height: 72px;
+  }
+
+  .navContainer {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .navbarClass .mist {
+    font-size: 24px;
+  }
+
+  .sidebar.offcanvas {
+    --bs-offcanvas-width: 360px;
+  }
+}
+
+
+/* =========================================================
+   SMALL LAPTOP / TABLET LANDSCAPE (992px and up)
+   Sidebar becomes a horizontal navbar
+   ========================================================= */
+
+@media (min-width: 992px) {
+  .navbarClass {
+    min-height: 80px;
+  }
+
+  .navbarClass .mist {
+    font-size: 22px;
+  }
+
+  .navbarClass .sidebar .sidebarBody {
+    flex: 1 1 auto;
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+  }
+
+  .navbarClass .sidebarNav {
+    flex: 1;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .navbarClass .sidebarNav .nav-link.custom-link {
+    margin: 0 10px;
+    padding: 8px 2px;
+    font-size: 13px;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+
+  .navbarClass .sidebarNav .nav-link.custom-link.active {
+    border-bottom-color: #735c00;
+  }
+
+  .navbarClass .btn.buttonBook {
+    width: auto;
+    min-width: 130px;
+    margin: 0;
+    padding: 9px 18px;
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================================
+   LAPTOP AND DESKTOP (1200px and up)
+   ========================================================= */
+
+@media (min-width: 1200px) {
+  .navContainer {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .navbarClass .mist {
+    font-size: 26px;
+  }
+
+  .navbarClass .sidebarNav .nav-link.custom-link {
+    margin: 0 25px;
+    font-size: 14px;
+  }
+
+  .navbarClass .btn.buttonBook {
+    min-width: 150px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sidebarNav .nav-link.custom-link,
+  .btn.buttonBook {
+    transition: none;
+  }
+
+  .btn.buttonBook:hover {
+    transform: none;
+  }
+}

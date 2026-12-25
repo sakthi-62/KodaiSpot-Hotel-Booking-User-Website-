@@ -1,0 +1,268 @@
+const kodaiPlaces = [
+  {
+    id: 1,
+    name: "Kodaikanal Lake",
+    category: "Lakes",
+    location: "Kodaikanal Town",
+    description:
+      "A beautiful star-shaped man-made lake surrounded by green hills. Visitors enjoy boating, cycling and walking around the lake.",
+    highlights: ["Boating", "Cycling", "Horse Riding", "Photography"],
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900",
+    map: "Kodaikanal Lake",
+  },
+  {
+    id: 2,
+    name: "Coaker's Walk",
+    category: "Viewpoints",
+    location: "Near Kodaikanal Lake",
+    description:
+      "A scenic pedestrian pathway along the mountain edge offering panoramic views of valleys and surrounding hills.",
+    highlights: ["Mountain Views", "Walking", "Photography"],
+    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900",
+    map: "Coakers Walk Kodaikanal",
+  },
+  {
+    id: 3,
+    name: "Bryant Park",
+    category: "Parks",
+    location: "Near Kodaikanal Lake",
+    description:
+      "A famous botanical garden featuring colourful flowers, ornamental plants and a glasshouse.",
+    highlights: ["Flower Garden", "Glasshouse", "Family Visit"],
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900",
+    map: "Bryant Park Kodaikanal",
+  },
+  {
+    id: 4,
+    name: "Pine Forest",
+    category: "Forests",
+    location: "Forest Road",
+    description:
+      "A peaceful forest of tall pine trees, popular for nature walks and landscape photography.",
+    highlights: ["Pine Trees", "Nature Walk", "Photography"],
+    image: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=900",
+    map: "Pine Forest Kodaikanal",
+  },
+  {
+    id: 5,
+    name: "Pillar Rocks",
+    category: "Rocks & Caves",
+    location: "Pillar Rocks Road",
+    description:
+      "Impressive granite rock pillars rising above a deep green valley, often surrounded by mist.",
+    highlights: ["Rock Formations", "Valley Views", "Photography"],
+    image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900",
+    map: "Pillar Rocks Kodaikanal",
+  },
+  {
+    id: 6,
+    name: "Guna Caves",
+    category: "Rocks & Caves",
+    location: "Pine Forest Area",
+    description:
+      "A famous natural cave area also known as Devil's Kitchen. Visitors should follow the official restricted-access boundaries.",
+    highlights: ["Forest Scenery", "Rock Formations", "Viewpoint"],
+    image: "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
+    map: "Guna Caves Kodaikanal",
+  },
+  {
+    id: 7,
+    name: "Green Valley View",
+    category: "Viewpoints",
+    location: "Golf Links Road",
+    description:
+      "A spectacular viewpoint overlooking deep valleys and distant mountain landscapes.",
+    highlights: ["Valley View", "Mountain Scenery", "Photography"],
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900",
+    map: "Green Valley View Kodaikanal",
+  },
+  {
+    id: 8,
+    name: "Dolphin's Nose",
+    category: "Viewpoints",
+    location: "Vattakanal",
+    description:
+      "A dramatic rock projection overlooking the beautiful Palani Hills. Reaching the viewpoint involves a trek.",
+    highlights: ["Trekking", "Rock View", "Mountain Scenery"],
+    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900",
+    map: "Dolphins Nose Kodaikanal",
+  },
+  {
+    id: 9,
+    name: "Upper Lake View",
+    category: "Viewpoints",
+    location: "Kodaikanal Lake Road",
+    description:
+      "A beautiful viewpoint from which visitors can admire the star-shaped Kodaikanal Lake and surrounding hills.",
+    highlights: ["Lake View", "Photography", "Sunrise"],
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900",
+    map: "Upper Lake View Kodaikanal",
+  },
+  {
+    id: 10,
+    name: "Moir Point",
+    category: "Viewpoints",
+    location: "Berijam Road",
+    description:
+      "A scenic mountain viewpoint surrounded by forest landscapes and beautiful valley views.",
+    highlights: ["Forest Views", "Photography", "Mountain Scenery"],
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900",
+    map: "Moir Point Kodaikanal",
+  },
+  {
+    id: 11,
+    name: "Silver Cascade Falls",
+    category: "Waterfalls",
+    location: "Kodaikanal Ghat Road",
+    description:
+      "A popular waterfall on the approach to Kodaikanal, formed by the overflow of Kodaikanal Lake.",
+    highlights: ["Waterfall", "Photography", "Scenic Stop"],
+    image: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900",
+    map: "Silver Cascade Falls Kodaikanal",
+  },
+  {
+    id: 12,
+    name: "Bear Shola Falls",
+    category: "Waterfalls",
+    location: "Near Kodaikanal Lake",
+    description:
+      "A peaceful forest waterfall and picnic destination, with water flow varying by season.",
+    highlights: ["Forest", "Waterfall", "Nature"],
+    image: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900",
+    map: "Bear Shola Falls Kodaikanal",
+  },
+  {
+    id: 13,
+    name: "Pambar Falls",
+    category: "Waterfalls",
+    location: "Near Vattakanal",
+    description:
+      "A scenic waterfall in a green natural setting, also known locally as Liril Falls.",
+    highlights: ["Waterfall", "Nature Walk", "Photography"],
+    image: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900",
+    map: "Pambar Falls Kodaikanal",
+  },
+  {
+    id: 14,
+    name: "Fairy Falls",
+    category: "Waterfalls",
+    location: "Kodaikanal",
+    description:
+      "A charming natural waterfall surrounded by greenery and rocky landscapes.",
+    highlights: ["Waterfall", "Nature", "Photography"],
+    image: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900",
+    map: "Fairy Falls Kodaikanal",
+  },
+  {
+    id: 15,
+    name: "Thalaiyar Falls View",
+    category: "Waterfalls",
+    location: "Palani Hills",
+    description:
+      "Known as Rat Tail Falls, this impressive waterfall is admired from suitable distant viewpoints.",
+    highlights: ["Tall Waterfall", "Mountain Views", "Photography"],
+    image: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900",
+    map: "Thalaiyar Falls View Point",
+  },
+  {
+    id: 16,
+    name: "Berijam Lake",
+    category: "Lakes",
+    location: "Berijam Forest Road",
+    description:
+      "A serene forest lake surrounded by protected natural landscapes. Entry is subject to forest department permission.",
+    highlights: ["Forest Lake", "Bird Watching", "Nature"],
+    image: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=900",
+    map: "Berijam Lake Kodaikanal",
+  },
+  {
+    id: 17,
+    name: "Mannavanur Lake",
+    category: "Lakes",
+    location: "Mannavanur Village",
+    description:
+      "A scenic highland lake surrounded by open grasslands, hills and peaceful village landscapes.",
+    highlights: ["Boating", "Grasslands", "Photography"],
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900",
+    map: "Mannavanur Lake",
+  },
+  {
+    id: 18,
+    name: "Chettiar Park",
+    category: "Parks",
+    location: "Chettiar Road",
+    description:
+      "A peaceful landscaped garden featuring flowering plants, lawns and green surroundings.",
+    highlights: ["Garden", "Flowers", "Family Visit"],
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900",
+    map: "Chettiar Park Kodaikanal",
+  },
+  {
+    id: 19,
+    name: "Kurinji Andavar Temple",
+    category: "Temples & Churches",
+    location: "Kurinji Andavar Temple Road",
+    description:
+      "A famous Lord Murugan temple known for its association with the Kurinji flower and beautiful Palani Hills views.",
+    highlights: ["Temple", "Culture", "Mountain Views"],
+    image: "https://images.unsplash.com/photo-1604608672516-6e3e1b8d1f52?w=900",
+    map: "Kurinji Andavar Temple Kodaikanal",
+  },
+  {
+    id: 20,
+    name: "La Saleth Church",
+    category: "Temples & Churches",
+    location: "Kodaikanal",
+    description:
+      "A historic Catholic shrine known for its peaceful hilltop setting and religious celebrations.",
+    highlights: ["Architecture", "Heritage", "Prayer"],
+    image: "https://images.unsplash.com/photo-1514894780887-121968d00567?w=900",
+    map: "La Saleth Church Kodaikanal",
+  },
+  {
+    id: 21,
+    name: "Shenbaganur Museum",
+    category: "Museums & Science",
+    location: "Shenbaganur",
+    description:
+      "A natural history museum featuring collections related to local plants, animals, orchids and archaeology.",
+    highlights: ["Museum", "Orchids", "Natural History"],
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900",
+    map: "Shenbaganur Museum Kodaikanal",
+  },
+  {
+    id: 22,
+    name: "Kodaikanal Solar Observatory",
+    category: "Museums & Science",
+    location: "Observatory Road",
+    description:
+      "A historic solar research institution with an astronomy museum and visitor access subject to its current schedule.",
+    highlights: ["Astronomy", "Science Museum", "Solar Research"],
+    image: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900",
+    map: "Kodaikanal Solar Observatory",
+  },
+  {
+    id: 23,
+    name: "Poombarai Village",
+    category: "Villages",
+    location: "Poombarai",
+    description:
+      "A beautiful mountain village famous for terraced farms, traditional homes and scenic valley views.",
+    highlights: ["Village Life", "Terraced Farms", "Photography"],
+    image: "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=900",
+    map: "Poombarai Village Kodaikanal",
+  },
+  {
+    id: 24,
+    name: "Silent Valley View",
+    category: "Viewpoints",
+    location: "Berijam Road",
+    description:
+      "A peaceful forest viewpoint offering expansive views of green valleys and layered hills.",
+    highlights: ["Valley Views", "Forest", "Photography"],
+    image: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=900",
+    map: "Silent Valley View Kodaikanal",
+  },
+];
+
+export default kodaiPlaces;

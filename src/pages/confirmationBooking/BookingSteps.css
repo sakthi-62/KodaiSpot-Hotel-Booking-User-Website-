@@ -1,0 +1,118 @@
+.bookingSteps {
+    width: 100%;
+    max-width: 1000px;
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+
+    padding: 0 30px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   STEP
+========================= */
+
+.stepItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 70px;
+}
+
+
+/* =========================
+   CIRCLE
+========================= */
+
+.stepCircle {
+    width: 32px;
+    height: 32px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #d9d9d2;
+
+    background: #faf9f4;
+
+    color: #d0d0ca;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    box-sizing: border-box;
+}
+
+
+/* Active step */
+
+.stepCircle.active {
+    border-color: #062b1a;
+
+    background: #062b1a;
+
+    color: white;
+}
+
+
+/* Completed step */
+
+.stepCircle.completed {
+    border-color: #062b1a;
+
+    background: #062b1a;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.stepTitle {
+    margin-top: 9px;
+
+    color: #bcbcb5;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.8px;
+}
+
+.activeTitle {
+    color: #173127;
+}
+
+
+/* =========================
+   LINE
+========================= */
+
+.stepLine {
+    flex: 1;
+
+    height: 1.5px;
+
+    background: #e3e2dc;
+
+    margin: 0 18px;
+
+    margin-bottom: 23px;
+}
+
+.completedLine {
+    background: #87948d;
+}

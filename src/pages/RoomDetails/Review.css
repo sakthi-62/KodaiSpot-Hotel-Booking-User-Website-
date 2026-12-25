@@ -1,0 +1,85 @@
+.review-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 35px;
+    text-align: center;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.review-container h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.review-subtitle {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Stars */
+
+.rating-stars {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 20px 0 10px;
+}
+
+.star {
+    font-size: 32px;
+    color: #d5d5d5;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.star:hover {
+    transform: scale(1.15);
+}
+
+.star.active {
+    color: #f5b301;
+}
+
+.rating-text {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Review textarea */
+
+.review-container textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.review-container textarea:focus {
+    border-color: #999;
+}
+
+/* Button */
+
+.review-container button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.review-container button:hover {
+    background: #444;
+}

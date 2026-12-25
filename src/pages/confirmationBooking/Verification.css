@@ -1,0 +1,446 @@
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.container {
+    min-height: 82vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 20px;
+
+    box-sizing: border-box;
+
+    /* soft luxury background */
+    background: #f5f4ef;
+}
+
+
+/* =========================================
+   MAIN OTP CARD
+========================================= */
+
+.otpbox {
+    width: 100%;
+    max-width: 600px;
+
+    min-height: 520px;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    border: 1px solid rgba(30, 50, 40, 0.06);
+
+    border-radius: 7px;
+
+    padding: 48px 48px 42px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    box-shadow:
+        0 12px 35px rgba(30, 50, 40, 0.06),
+        0 2px 8px rgba(30, 50, 40, 0.03);
+}
+
+
+/* =========================================
+   LOCK ICON
+========================================= */
+
+.usericon {
+    display: flex;
+    justify-content: center;
+
+    margin-bottom: 27px;
+}
+
+.iconchild {
+    width: 64px;
+    height: 64px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #edf1eb;
+
+    border-radius: 12px;
+}
+
+.iconchild svg {
+    color: #08251a !important;
+}
+
+
+/* =========================================
+   HEADING SECTION
+========================================= */
+
+.text h1 {
+    margin: 0;
+
+    color: #09271c;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 31px;
+
+    font-weight: 600;
+
+    letter-spacing: -0.5px;
+}
+
+.text h5 {
+    margin: 15px 0 0 !important;
+
+    color: #686c68;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+}
+
+.text h6 {
+    margin: 6px 0 0 !important;
+
+    color: #10291f;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.2px;
+}
+
+
+/* =========================================
+   OTP INPUT BOXES
+========================================= */
+
+.otpinput {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 35px;
+    margin-bottom: 33px;
+}
+
+.otp-digit {
+    width: 56px;
+    height: 64px;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    background: #faf9f5;
+
+    border: 1px solid #dedfd9;
+
+    border-radius: 4px;
+
+    outline: none;
+
+    text-align: center;
+
+    color: #09271c;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 24px;
+
+    font-weight: 500;
+
+    transition: all 0.2s ease;
+}
+
+
+/* First / active OTP box */
+
+.otp-digit:focus {
+    border: 2px solid #09271c;
+
+    background: #fffefb;
+
+    box-shadow: none;
+}
+
+
+/* =========================================
+   TIMER
+========================================= */
+
+.timer {
+    min-height: 30px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    color: #626661;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 400;
+}
+
+.timer svg {
+    color: #5f6560;
+
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   RESEND BUTTON
+========================================= */
+
+.resend-btn {
+    border: none;
+
+    background: transparent;
+
+    color: #09271c;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    padding: 5px 10px;
+
+    font-family: Arial, sans-serif;
+}
+
+.resend-btn:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   VERIFY BUTTON
+========================================= */
+
+.verifybtn {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 23px;
+}
+
+.vbtn {
+    width: 100%;
+
+    height: 49px;
+
+    border: none;
+
+    border-radius: 4px;
+
+    background: #032417;
+
+    color: #e3c95b;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.vbtn:hover:not(:disabled) {
+    background: #062d1d;
+
+    transform: translateY(-1px);
+}
+
+.vbtn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+
+/* Disabled button */
+
+.vbtn:disabled {
+    background: #c9cec9;
+
+    color: #ffffff;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   CHANGE PHONE NUMBER
+========================================= */
+
+.Cnumber {
+    margin-top: 27px;
+
+    text-align: center;
+}
+
+.Cnumber a {
+    color: #243a30;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.Cnumber a:hover {
+    color: #09271c;
+
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 700px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .otpbox {
+        max-width: 580px;
+
+        padding: 42px 35px 35px;
+    }
+
+    .text h1 {
+        font-size: 28px;
+    }
+
+    .otpinput {
+        gap: 12px;
+    }
+
+    .otp-digit {
+        width: 52px;
+        height: 60px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .container {
+        min-height: 85vh;
+
+        padding: 20px 12px;
+    }
+
+    .otpbox {
+        min-height: auto;
+
+        padding: 35px 20px 30px;
+
+        border-radius: 8px;
+    }
+
+    .iconchild {
+        width: 58px;
+        height: 58px;
+    }
+
+    .text h1 {
+        font-size: 24px;
+
+        line-height: 1.25;
+    }
+
+    .text h5 {
+        font-size: 14px;
+    }
+
+    .text h6 {
+        font-size: 15px;
+    }
+
+    .otpinput {
+        gap: 7px;
+
+        margin-top: 28px;
+        margin-bottom: 28px;
+    }
+
+    .otp-digit {
+        width: 43px;
+        height: 52px;
+
+        font-size: 21px;
+    }
+
+    .vbtn {
+        height: 48px;
+
+        font-size: 12px;
+    }
+
+    .Cnumber a {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .otpbox {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .otpinput {
+        gap: 5px;
+    }
+
+    .otp-digit {
+        width: 40px;
+        height: 50px;
+    }
+}
